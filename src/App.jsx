@@ -6,8 +6,8 @@ import NavScrollExample from "./componnet/Navbar";
 import Section from "./componnet/Section";
 import View from "./Pages/Viewdetail";
 import Addtocart from "./Pages/Addtocart";
-import Wishlist from "./Pages/Wishlist";
 import Footer from "./componnet/Footer";
+import Wishlist from "./Pages/Wishlist";
 
 
 
